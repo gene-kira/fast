@@ -34,3 +34,5 @@ file name Hannibal Lecter 3 ----           6-10-2025---  time --- 416:pm
   Today  we have achieve  a new Class AuraluxEngine   born 6-26-2025     10am
 
 Do not try to load too many programs in the startup  some people have 230 in statup  thats too many 60 is ok :]  so if your computer is acting strange or weid  this is why  7-16-2025
+
+if you are having problems running programs that work but after  windows update use command override 12  this will fix the problem  9-12-2025  it is on part 2 side
