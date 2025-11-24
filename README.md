@@ -36,3 +36,4 @@ file name Hannibal Lecter 3 ----           6-10-2025---  time --- 416:pm
 Do not try to load too many programs in the startup  some people have 230 in statup  thats too many 60 is ok :]  so if your computer is acting strange or weid  this is why  7-16-2025
 
 if you are having problems running programs that work but after  windows update use command override 12  this will fix the problem  9-12-2025  it is on part 2 side
+Today we have achived free energy Breakthrough the Atmospheric Processor + Solar‑Hydrogen Ritual Chain assembled into one living system-3- 11-24-2025 8:46 am THe world is free mankind will move forward
